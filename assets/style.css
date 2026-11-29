@@ -1,0 +1,139 @@
+/* アサノネ (Dawn Atlas) 公式サイト共通スタイル
+   低彩度クールトーン + クリーム地 + 水モチーフ。外部フォント・CDN不使用。 */
+:root{
+  --paper:#F7F2E9;
+  --ink:#2E4256;
+  --slate:#33566E;
+  --mid:#5B7E99;
+  --light:#86A6BC;
+  --card:#EDF1EE;
+  --card2:#E7EDEA;
+  --line:#D9DFE2;
+  --gold:#D9A94F;
+  --white:#FFFDF8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Noto Sans",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%}
+a{color:var(--slate)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* 言語スイッチャー */
+.langbar{
+  display:flex;flex-wrap:wrap;gap:6px;justify-content:center;
+  padding:14px 12px 4px;
+}
+.langbar a{
+  font-size:.82rem;text-decoration:none;color:var(--mid);
+  border:1px solid var(--line);border-radius:999px;padding:3px 12px;background:var(--white);
+}
+.langbar a[aria-current="page"]{
+  background:var(--slate);color:#fff;border-color:var(--slate);font-weight:600;
+}
+
+/* ヒーロー */
+.hero{text-align:center;padding:34px 0 0}
+.hero .logo{
+  width:168px;height:168px;border-radius:36px;
+  box-shadow:0 10px 30px rgba(51,86,110,.18);
+}
+.hero h1{
+  font-size:2.6rem;letter-spacing:.06em;color:var(--slate);
+  margin-top:20px;font-weight:800;line-height:1.25;
+}
+.hero .enname{
+  font-size:1rem;letter-spacing:.35em;color:var(--mid);
+  text-transform:uppercase;margin-top:2px;
+}
+.hero .tagline{
+  font-size:1.25rem;font-weight:700;color:var(--ink);
+  margin:22px auto 10px;max-width:640px;line-height:1.6;
+}
+.hero .lead{max-width:640px;margin:0 auto;color:#43586B}
+.hero .badge{
+  display:inline-block;margin-top:18px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;
+  padding:5px 16px;font-size:.88rem;color:var(--slate);font-weight:600;
+}
+.hero .devnote{
+  max-width:640px;margin:26px auto 0;background:var(--white);
+  border:1px solid var(--line);border-radius:16px;padding:18px 20px;
+}
+.btn{
+  display:inline-block;margin-top:12px;background:var(--slate);color:#fff;
+  text-decoration:none;font-weight:700;border-radius:999px;padding:11px 28px;
+}
+.btn:hover{background:var(--mid)}
+.wave{display:block;width:100%;height:56px;margin-top:34px}
+
+/* セクション共通 */
+section{padding:44px 0 6px}
+h2{
+  font-size:1.55rem;color:var(--slate);font-weight:800;
+  margin-bottom:8px;line-height:1.4;
+}
+.lead{color:#43586B;max-width:700px}
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:16px;margin-top:20px;
+}
+.card{
+  background:var(--card);border-radius:16px;padding:20px;
+}
+.card h3{font-size:1.05rem;color:var(--slate);margin-bottom:6px}
+.card p{font-size:.94rem;color:#43586B}
+
+/* 音コレクション */
+.sounds{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  gap:16px;margin-top:20px;
+}
+.sound{
+  background:var(--white);border:1px solid var(--line);
+  border-radius:16px;padding:18px;
+}
+.sound .country{font-size:.8rem;color:var(--mid);font-weight:700;letter-spacing:.08em}
+.sound .place{font-size:1.12rem;font-weight:800;color:var(--slate);margin:2px 0 0}
+.sound .label{font-size:.95rem;color:var(--ink);margin-bottom:4px}
+.sound .real{
+  display:inline-block;font-size:.72rem;font-weight:700;color:#8a6414;
+  background:#F6E7C4;border-radius:999px;padding:2px 10px;margin:6px 0 10px;
+}
+.sound audio{width:100%;height:38px}
+
+/* 応援 */
+.support{
+  background:var(--card2);border-radius:20px;padding:28px 24px;margin-top:20px;
+}
+.support p{max-width:660px;color:#43586B}
+.support .note{font-size:.88rem;margin-top:10px}
+
+/* FAQ */
+.faq{margin-top:14px}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:14px;
+  padding:14px 18px;margin-bottom:10px;
+}
+.faq summary{font-weight:700;color:var(--slate);cursor:pointer}
+.faq p{margin-top:8px;color:#43586B;font-size:.95rem}
+
+/* フッター */
+footer{
+  text-align:center;padding:44px 20px 36px;color:var(--mid);font-size:.88rem;
+}
+footer .note{max-width:640px;margin:0 auto 10px}
+footer .copy{font-weight:600;color:var(--slate)}
+
+@media (max-width:560px){
+  .hero h1{font-size:2rem}
+  .hero .logo{width:128px;height:128px;border-radius:28px}
+  .hero .tagline{font-size:1.1rem}
+  h2{font-size:1.3rem}
+}
