@@ -137,3 +137,9 @@ footer .copy{font-weight:600;color:var(--slate)}
   .hero .tagline{font-size:1.1rem}
   h2{font-size:1.3rem}
 }
+
+/* レビュー修正で追加: 状態表示・音カードの説明と尺 */
+.hero .status{font-weight:700;color:var(--slate);font-size:.95rem;margin-top:8px}
+.hero .devnote .btn{margin-left:4px;margin-right:4px}
+.sound .desc{font-size:.86rem;color:#43586B;margin-top:2px}
+.sound .len{font-size:.8rem;color:var(--mid);margin-top:1px}
