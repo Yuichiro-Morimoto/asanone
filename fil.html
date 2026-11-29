@@ -33,8 +33,10 @@
     <p class="lead">Ang Asanone ay isang alarm app na gumigising sa iyo gamit ang tunay na “tunog ng umaga” na ni-record sa iba&#x27;t ibang lugar sa mundo — huni ng mga ibon, ingay ng palengke sa umaga, alon sa tabing-dagat. Saan sa mundo ka gigising bukas?</p>
     <span class="badge">Lahat ng tunog ay tunay na recording, ni-record mismo sa lugar</span>
     <div class="devnote">
-      <p>Kasalukuyang ginagawa ang Android app. Samantala, maaari mong subukan ang mga tunog at ang karanasan ng paggising sa web test version.</p>
-      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Buksan ang web test version</a>
+      <p>Maaari mong subukan agad ang mga tunog at ang karanasan ng paggising sa web test version. Nasa maagang release na ang Android app.</p>
+      <p class="status">Android v0.2.1 maagang release / Inihahanda pa ang iPhone version / Ad-free na one-time purchase pinaplano sa ¥500–800</p>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Subukan ngayon (web test version)</a>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/#androidBtn" target="_blank" rel="noopener">Subukan ang Android version</a>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 960 56" preserveAspectRatio="none" aria-hidden="true">
@@ -62,20 +64,26 @@
 <p class="place">Lungsod ng Ho Chi Minh</p>
 <p class="label">Tunog ng kalye sa ulan</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Tunog ng ulan at ng lungsod</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/vn-hochiminh-rain.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Biyetnam</p>
 <p class="place">Da Nang</p>
-<p class="label">Umaga sa tabing-dagat</p>
+<p class="label">Dagat na may malalakas na alon</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Malalakas na alon</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/vn-danang-nightbeach.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Indonesia</p>
 <p class="place">Bali</p>
-<p class="label">Koro ng mga ibon at insekto</p>
+<p class="label">Masiglang huni ng mga ibon</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Huni ng mga ibon at insekto</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/id-bali-live-birds.mp3"></audio>
 </div>
 <div class="sound">
@@ -83,6 +91,8 @@
 <p class="place">Ubud</p>
 <p class="label">Mga ibon at insekto sa daang-bundok</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Mga ibon at insekto sa tahimik na daang-bundok</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/id-ubud-mountainpath.mp3"></audio>
 </div>
 <div class="sound">
@@ -90,13 +100,17 @@
 <p class="place">Kota Kinabalu</p>
 <p class="label">Umaga sa kapihan</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Ambience ng kapihan sa umaga</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/my-kotakinabalu-cafe.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Pilipinas</p>
 <p class="place">Oslob</p>
-<p class="label">Umaga sa tabing-dagat</p>
+<p class="label">Kalmadong dagat sa umaga</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Marahang alon</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/ph-oslob-sea.mp3"></audio>
 </div>
 <div class="sound">
@@ -104,6 +118,8 @@
 <p class="place">Phnom Penh</p>
 <p class="label">Mga tunog ng kalye sa umaga</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Ambience ng kalye sa umaga</p>
+<p class="len">Mga 30 segundo</p>
 <audio controls preload="none" src="sounds/kh-phnompenh-morning.mp3"></audio>
 </div>
 <div class="sound">
@@ -111,13 +127,17 @@
 
 <p class="label">Mga ibon sa taglagas</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Huni ng mga ibon sa taglagas</p>
+<p class="len">Mga 85 segundo</p>
 <audio controls preload="none" src="sounds/jp-japan-1.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Hapon</p>
 
-<p class="label">Mga tunog ng unang bahagi ng tag-init</p>
+<p class="label">Mga ibon ng unang tag-init</p>
 <span class="real">Tunay na recording</span>
+<p class="desc">Huni ng mga ibon sa unang tag-init (ni-record noong Hunyo 2024)</p>
+<p class="len">Mga 81 segundo</p>
 <audio controls preload="none" src="sounds/jp-japan-2.mp3"></audio>
 </div>
     </div>
@@ -132,22 +152,31 @@
     </div>
   </section>
 
+
+  <section>
+    <h2>Mga madalas itanong</h2>
+    <div class="faq">
+<details><summary>Bakit ibang tunog tuwing umaga?</summary><p>Ang pagkarinig ng iisang tunog tuwing umaga ay nag-uugnay nito sa utak sa pakiramdam na ayaw bumangon (nakondisyong reflex). Kung nagbabago ang tunog araw-araw, mas mahirap mabuo ang ugnayang iyon at gumagaan ang umaga.</p></details>
+<details><summary>Saan ni-record ang mga tunog?</summary><p>Lahat ng tunog ay ni-record mismo sa lugar ng manlalakbay na si “Molly.” Walang ginamit na stock o gawa-gawang tunog. Huni ng mga ibon, alon sa tabing-dagat, kalye sa ulan, pakiramdam ng kapihan sa umaga — ang umaga ng lugar na iyon, kung ano talaga ito. Ang mga kampana at tunog ng palengke sa umaga ay pinaplano pang i-record sa hinaharap.</p></details>
+<details><summary>Libre ba ang app?</summary><p>Oo, libre itong gamitin. May mga ad ang app, at pinaplano ang isang bayad na plan (isang beses na pagbili) para alisin ang mga ito. Lumalabas lang ang mga ad sa settings at collection screens — hindi kailanman sa screen habang tumutunog. Gumagana rin ang alarm kahit offline.</p></details>
+<details><summary>Darami pa ba ang mga tunog?</summary><p>Oo — ngunit tuwing may bagong biyahe lang si Molly. Pinaplano nang idagdag ang mga tunog mula sa Yogyakarta, Penang, Cebu at Siem Reap, at darami pa sa bawat paglalakbay. Sa pagpapanatili lang ng app, patuloy na darami ang mga lugar kung saan ka maaaring gumising.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tungkol kay Molly</h2>
+    <div class="support">
+      <p>Ang lumikha, si Molly, ay nakapaglakbay na sa 12 bansa, pati na ang Hawaii at Guam. Sa bawat paglalakbay, patuloy niyang ni-rerecord ang mga tunog ng umaga ng bawat lugar.</p>
+      <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn" href="https://www.tiktok.com/@molly_japanese" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </section>
   <section>
     <h2>Suportahan ang mga bagong tunog ng umaga</h2>
     <div class="support">
       <p>Ang mga tunog sa app na ito ay ang mga paglalakbay mismo ni Molly. Ang pagsuporta sa kanyang paglalakbay ay tutulong sa kanya na makarating sa susunod na bansa, at madaragdagan ang mga tunog ng umaga.</p>
       <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">Suportahan sa YouTube (Super Thanks)</a>
       <p class="note">Sa naka-link na YouTube channel na “HOBISAYA,” maaari kang sumuporta sa pamamagitan ng “Thanks (Super Thanks)” sa isang video.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Mga madalas itanong</h2>
-    <div class="faq">
-<details><summary>Bakit ibang tunog tuwing umaga?</summary><p>Kapag iisang tunog ang naririnig mo tuwing umaga, iniuugnay ito ng utak sa pakiramdam na ayaw bumangon (nakondisyong reflex). Kung nagbabago ang tunog sa bawat pagkakataon, mas mahirap mabuo ang ugnayang iyon, at bahagyang gumagaan ang umaga.</p></details>
-<details><summary>Saan ni-record ang mga tunog?</summary><p>Lahat ng tunog ay ni-record mismo sa lugar ng manlalakbay na si “Molly.” Walang ginamit na stock o gawa-gawang tunog. Kampana ng templo, ingay ng palengke sa umaga, alon sa tabing-dagat — ang umaga ng lugar na iyon, kung ano talaga ito.</p></details>
-<details><summary>Libre ba ang app?</summary><p>Oo, libre itong gamitin. May mga ad ang app, at pinaplano ang isang bayad na plan (isang beses na pagbili) para alisin ang mga ito. Lumalabas lang ang mga ad sa settings at collection screens — hindi kailanman sa screen habang tumutunog. Gumagana rin ang alarm kahit offline.</p></details>
-<details><summary>Darami pa ba ang mga tunog?</summary><p>Oo — ngunit tuwing may bagong biyahe lang si Molly. Sa bawat bagong paglalakbay, idinaragdag ang tunog ng umaga ng lugar na iyon. Sa pagpapanatili lang ng app, patuloy na darami ang mga lugar kung saan ka maaaring gumising.</p></details>
     </div>
   </section>
 </main>

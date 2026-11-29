@@ -33,8 +33,10 @@
     <p class="lead">Asanone là ứng dụng báo thức đánh thức bạn bằng những “âm thanh buổi sáng” thật, được ghi lại ở nhiều nơi trên thế giới — tiếng chim hót, sự nhộn nhịp của chợ sáng, sóng biển. Sáng mai, bạn sẽ thức dậy ở nơi nào trên thế giới?</p>
     <span class="badge">Mọi âm thanh đều là bản ghi thật, được ghi tại địa phương</span>
     <div class="devnote">
-      <p>Ứng dụng Android hiện đang được phát triển. Trước mắt, bạn có thể trải nghiệm âm thanh và cảm giác thức dậy trong phiên bản thử nghiệm trên web.</p>
-      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Mở phiên bản thử nghiệm trên web</a>
+      <p>Bạn có thể thử ngay âm thanh và trải nghiệm thức dậy trong phiên bản thử nghiệm trên web. Ứng dụng Android đang được phát hành trước.</p>
+      <p class="status">Android v0.2.1 đang phát hành trước / Phiên bản iPhone đang chuẩn bị / Gói mua một lần không quảng cáo dự kiến ¥500–800</p>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Thử ngay (bản thử nghiệm web)</a>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/#androidBtn" target="_blank" rel="noopener">Thử phiên bản Android</a>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 960 56" preserveAspectRatio="none" aria-hidden="true">
@@ -62,20 +64,26 @@
 <p class="place">Hồ Chí Minh</p>
 <p class="label">Đường phố ngày mưa</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Tiếng mưa và hơi thở của thành phố</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/vn-hochiminh-rain.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Việt Nam</p>
 <p class="place">Đà Nẵng</p>
-<p class="label">Buổi sáng bên biển</p>
+<p class="label">Biển sóng mạnh</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Sóng mạnh</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/vn-danang-nightbeach.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Indonesia</p>
 <p class="place">Bali</p>
-<p class="label">Hòa ca của chim và côn trùng</p>
+<p class="label">Tiếng chim hót rộn ràng</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Tiếng chim và côn trùng</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/id-bali-live-birds.mp3"></audio>
 </div>
 <div class="sound">
@@ -83,6 +91,8 @@
 <p class="place">Ubud</p>
 <p class="label">Chim và côn trùng trên đường núi</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Chim và côn trùng trên con đường núi yên tĩnh</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/id-ubud-mountainpath.mp3"></audio>
 </div>
 <div class="sound">
@@ -90,13 +100,17 @@
 <p class="place">Kota Kinabalu</p>
 <p class="label">Buổi sáng ở quán cà phê</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Không khí quán cà phê buổi sáng</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/my-kotakinabalu-cafe.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Philippines</p>
 <p class="place">Oslob</p>
-<p class="label">Buổi sáng bên biển</p>
+<p class="label">Biển lặng buổi sáng</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Sóng nhẹ nhàng</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/ph-oslob-sea.mp3"></audio>
 </div>
 <div class="sound">
@@ -104,6 +118,8 @@
 <p class="place">Phnom Penh</p>
 <p class="label">Âm thanh đường phố buổi sáng</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Âm thanh đường phố buổi sáng</p>
+<p class="len">Khoảng 30 giây</p>
 <audio controls preload="none" src="sounds/kh-phnompenh-morning.mp3"></audio>
 </div>
 <div class="sound">
@@ -111,13 +127,17 @@
 
 <p class="label">Chim mùa thu</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Tiếng chim mùa thu</p>
+<p class="len">Khoảng 85 giây</p>
 <audio controls preload="none" src="sounds/jp-japan-1.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Nhật Bản</p>
 
-<p class="label">Âm thanh đầu hè</p>
+<p class="label">Chim đầu hè</p>
 <span class="real">Ghi thật</span>
+<p class="desc">Tiếng chim đầu hè (ghi vào tháng 6 năm 2024)</p>
+<p class="len">Khoảng 81 giây</p>
 <audio controls preload="none" src="sounds/jp-japan-2.mp3"></audio>
 </div>
     </div>
@@ -132,22 +152,31 @@
     </div>
   </section>
 
+
+  <section>
+    <h2>Câu hỏi thường gặp</h2>
+    <div class="faq">
+<details><summary>Vì sao lại là âm thanh khác nhau mỗi sáng?</summary><p>Nghe cùng một âm thanh mỗi sáng khiến não liên kết nó với cảm giác không muốn dậy (phản xạ có điều kiện). Âm thanh thay đổi mỗi ngày sẽ khiến mối liên kết đó khó hình thành, và buổi sáng nhẹ nhàng hơn.</p></details>
+<details><summary>Các âm thanh được ghi ở đâu?</summary><p>Mọi âm thanh đều do du khách “Molly” trực tiếp ghi lại tại địa phương. Không sử dụng âm thanh có sẵn hay âm thanh tạo sẵn. Tiếng chim hót, sóng biển, đường phố ngày mưa, không khí quán cà phê buổi sáng — buổi sáng của nơi đó, nguyên vẹn như nó vốn có. Tiếng chuông và âm thanh chợ sáng dự định sẽ được ghi thêm trong tương lai.</p></details>
+<details><summary>Ứng dụng có miễn phí không?</summary><p>Có, ứng dụng miễn phí. Ứng dụng có hiển thị quảng cáo, và gói trả phí (mua một lần) để tắt quảng cáo đang được dự kiến. Quảng cáo chỉ xuất hiện ở màn hình cài đặt và bộ sưu tập — không bao giờ xuất hiện khi báo thức đang reo. Báo thức vẫn hoạt động khi không có mạng.</p></details>
+<details><summary>Sẽ có thêm âm thanh mới chứ?</summary><p>Có — nhưng chỉ khi Molly đi du lịch. Âm thanh từ Yogyakarta, Penang, Cebu và Siem Reap đang được lên kế hoạch, và sẽ thêm nữa sau mỗi chuyến đi. Chỉ cần giữ ứng dụng, những nơi bạn có thể thức dậy sẽ ngày càng nhiều.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Về Molly</h2>
+    <div class="support">
+      <p>Người sáng tạo, Molly, đã đi qua 12 quốc gia, cùng với Hawaii và Guam. Trong mỗi chuyến đi, anh ấy luôn ghi lại âm thanh buổi sáng của nơi mình đến.</p>
+      <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn" href="https://www.tiktok.com/@molly_japanese" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </section>
   <section>
     <h2>Ủng hộ những âm thanh buổi sáng mới</h2>
     <div class="support">
       <p>Âm thanh trong ứng dụng này chính là những chuyến đi của Molly. Ủng hộ chuyến đi sẽ giúp anh ấy đến được đất nước tiếp theo, và những âm thanh buổi sáng mới sẽ được thêm vào.</p>
       <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">Ủng hộ trên YouTube (Super Thanks)</a>
       <p class="note">Trên kênh YouTube “HOBISAYA” ở liên kết, bạn có thể ủng hộ qua “Cảm ơn (Super Thanks)” trong video.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Câu hỏi thường gặp</h2>
-    <div class="faq">
-<details><summary>Vì sao lại là âm thanh khác nhau mỗi sáng?</summary><p>Khi nghe cùng một âm thanh mỗi sáng, não sẽ liên kết âm thanh đó với cảm giác “không muốn dậy” (phản xạ có điều kiện). Nếu âm thanh thay đổi mỗi lần, sự liên kết đó khó hình thành hơn, và buổi sáng sẽ nhẹ nhàng hơn một chút.</p></details>
-<details><summary>Các âm thanh được ghi ở đâu?</summary><p>Mọi âm thanh đều do du khách “Molly” trực tiếp ghi lại tại địa phương. Không sử dụng âm thanh có sẵn hay âm thanh tạo sẵn. Chuông chùa, sự nhộn nhịp của chợ buổi sáng, sóng biển — buổi sáng của nơi đó, nguyên vẹn như nó vốn có.</p></details>
-<details><summary>Ứng dụng có miễn phí không?</summary><p>Có, ứng dụng miễn phí. Ứng dụng có hiển thị quảng cáo, và gói trả phí (mua một lần) để tắt quảng cáo đang được dự kiến. Quảng cáo chỉ xuất hiện ở màn hình cài đặt và bộ sưu tập — không bao giờ xuất hiện khi báo thức đang reo. Báo thức vẫn hoạt động khi không có mạng.</p></details>
-<details><summary>Sẽ có thêm âm thanh mới chứ?</summary><p>Có — nhưng chỉ khi Molly đi du lịch. Mỗi chuyến đi mới, âm thanh buổi sáng của vùng đất đó sẽ được thêm vào. Chỉ cần giữ ứng dụng, những nơi bạn có thể thức dậy sẽ ngày càng nhiều.</p></details>
     </div>
   </section>
 </main>

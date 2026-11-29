@@ -33,8 +33,10 @@
     <p class="lead">Asanone ialah aplikasi penggera yang mengejutkan anda dengan “bunyi pagi” sebenar yang dirakam di pelbagai tempat di dunia — kicauan burung, keramaian pasar pagi, ombak di tepi laut. Pagi esok, di manakah di dunia anda akan bangun?</p>
     <span class="badge">Semua bunyi adalah rakaman sebenar, dirakam di lokasi</span>
     <div class="devnote">
-      <p>Aplikasi Android kini sedang dibangunkan. Buat masa ini, anda boleh mencuba bunyi dan pengalaman bangun pagi dalam versi ujian web.</p>
-      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Buka versi ujian web</a>
+      <p>Anda boleh mencuba bunyi dan pengalaman bangun pagi sekarang juga dalam versi ujian web. Aplikasi Android telah dikeluarkan lebih awal.</p>
+      <p class="status">Android v0.2.1 keluaran awal / Versi iPhone sedang disiapkan / Pelan tanpa iklan sekali bayar dirancang pada ¥500–800</p>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Cuba sekarang (versi ujian web)</a>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/#androidBtn" target="_blank" rel="noopener">Cuba versi Android</a>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 960 56" preserveAspectRatio="none" aria-hidden="true">
@@ -62,20 +64,26 @@
 <p class="place">Ho Chi Minh</p>
 <p class="label">Jalan ketika hujan</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Bunyi hujan dan suasana bandar</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/vn-hochiminh-rain.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Vietnam</p>
 <p class="place">Da Nang</p>
-<p class="label">Pagi di tepi laut</p>
+<p class="label">Laut berombak kuat</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Ombak yang kuat</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/vn-danang-nightbeach.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Indonesia</p>
 <p class="place">Bali</p>
-<p class="label">Korus burung dan serangga</p>
+<p class="label">Kicauan burung yang meriah</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Bunyi burung dan serangga</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/id-bali-live-birds.mp3"></audio>
 </div>
 <div class="sound">
@@ -83,6 +91,8 @@
 <p class="place">Ubud</p>
 <p class="label">Burung dan serangga di laluan gunung</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Burung dan serangga di laluan gunung yang tenang</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/id-ubud-mountainpath.mp3"></audio>
 </div>
 <div class="sound">
@@ -90,13 +100,17 @@
 <p class="place">Kota Kinabalu</p>
 <p class="label">Pagi di kafe</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Suasana kafe pada waktu pagi</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/my-kotakinabalu-cafe.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Filipina</p>
 <p class="place">Oslob</p>
-<p class="label">Pagi di tepi laut</p>
+<p class="label">Laut tenang pada waktu pagi</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Ombak yang tenang</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/ph-oslob-sea.mp3"></audio>
 </div>
 <div class="sound">
@@ -104,6 +118,8 @@
 <p class="place">Phnom Penh</p>
 <p class="label">Bunyi jalan pada waktu pagi</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Suasana jalan pada waktu pagi</p>
+<p class="len">Kira-kira 30 saat</p>
 <audio controls preload="none" src="sounds/kh-phnompenh-morning.mp3"></audio>
 </div>
 <div class="sound">
@@ -111,13 +127,17 @@
 
 <p class="label">Burung musim luruh</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Bunyi burung musim luruh</p>
+<p class="len">Kira-kira 85 saat</p>
 <audio controls preload="none" src="sounds/jp-japan-1.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">Jepun</p>
 
-<p class="label">Bunyi awal musim panas</p>
+<p class="label">Burung awal musim panas</p>
 <span class="real">Rakaman sebenar</span>
+<p class="desc">Bunyi burung awal musim panas (dirakam pada Jun 2024)</p>
+<p class="len">Kira-kira 81 saat</p>
 <audio controls preload="none" src="sounds/jp-japan-2.mp3"></audio>
 </div>
     </div>
@@ -132,22 +152,31 @@
     </div>
   </section>
 
+
+  <section>
+    <h2>Soalan lazim</h2>
+    <div class="faq">
+<details><summary>Mengapa bunyi berbeza setiap pagi?</summary><p>Mendengar bunyi yang sama setiap pagi membuat otak mengaitkannya dengan perasaan tidak mahu bangun (refleks terkondisi). Jika bunyi berubah setiap hari, kaitan itu sukar terbentuk dan pagi terasa lebih ringan.</p></details>
+<details><summary>Di manakah bunyi-bunyi ini dirakam?</summary><p>Semua bunyi dirakam sendiri di lokasi oleh pengembara “Molly”. Tiada bunyi stok atau buatan digunakan. Kicauan burung, ombak di tepi laut, jalan ketika hujan, suasana kafe pada waktu pagi — pagi di tempat itu, seadanya. Bunyi loceng dan pasar pagi dirancang untuk rakaman akan datang.</p></details>
+<details><summary>Adakah aplikasi ini percuma?</summary><p>Ya, percuma untuk digunakan. Aplikasi memaparkan iklan, dan pelan berbayar (pembelian sekali) untuk membuangnya sedang dirancang. Iklan hanya muncul pada skrin tetapan dan koleksi — tidak pernah pada skrin semasa penggera berbunyi. Penggera tetap berfungsi tanpa internet.</p></details>
+<details><summary>Adakah bunyi akan bertambah?</summary><p>Ya — tetapi hanya apabila Molly mengembara. Bunyi dari Yogyakarta, Penang, Cebu dan Siem Reap dirancang untuk ditambah, dan akan bertambah pada setiap perjalanan. Hanya dengan menyimpan aplikasi ini, tempat anda boleh bangun akan terus bertambah.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tentang Molly</h2>
+    <div class="support">
+      <p>Penciptanya, Molly, telah mengembara ke 12 negara, serta Hawaii dan Guam. Dalam setiap perjalanan, dia terus merakam bunyi pagi tempat yang dilawatinya.</p>
+      <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn" href="https://www.tiktok.com/@molly_japanese" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </section>
   <section>
     <h2>Sokong bunyi pagi yang baharu</h2>
     <div class="support">
       <p>Bunyi dalam aplikasi ini adalah perjalanan Molly itu sendiri. Menyokong perjalanannya membolehkannya mencapai negara seterusnya, dan bunyi pagi baharu akan ditambah.</p>
       <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">Sokong di YouTube (Super Thanks)</a>
       <p class="note">Di saluran YouTube “HOBISAYA” pada pautan, anda boleh menyokong melalui “Terima kasih (Super Thanks)” pada video.</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Soalan lazim</h2>
-    <div class="faq">
-<details><summary>Mengapa bunyi berbeza setiap pagi?</summary><p>Apabila anda mendengar bunyi yang sama setiap pagi, otak mengaitkan bunyi itu dengan perasaan tidak mahu bangun (refleks terkondisi). Jika bunyinya berubah setiap kali, kaitan itu sukar terbentuk, dan pagi terasa sedikit lebih ringan.</p></details>
-<details><summary>Di manakah bunyi-bunyi ini dirakam?</summary><p>Semua bunyi dirakam sendiri di lokasi oleh pengembara “Molly”. Tiada bunyi stok atau buatan digunakan. Loceng kuil, keramaian pasar pagi, ombak di tepi laut — pagi di tempat itu, seadanya.</p></details>
-<details><summary>Adakah aplikasi ini percuma?</summary><p>Ya, percuma untuk digunakan. Aplikasi memaparkan iklan, dan pelan berbayar (pembelian sekali) untuk membuangnya sedang dirancang. Iklan hanya muncul pada skrin tetapan dan koleksi — tidak pernah pada skrin semasa penggera berbunyi. Penggera tetap berfungsi tanpa internet.</p></details>
-<details><summary>Adakah bunyi akan bertambah?</summary><p>Ya — tetapi hanya apabila Molly mengembara. Setiap perjalanan baharu, bunyi pagi dari daerah itu akan ditambah. Hanya dengan menyimpan aplikasi ini, tempat anda boleh bangun akan terus bertambah.</p></details>
     </div>
   </section>
 </main>

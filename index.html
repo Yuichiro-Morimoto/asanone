@@ -33,8 +33,10 @@
     <p class="lead">アサノネは、世界の各地で録音した「朝の音」で起こすアラームアプリです。鳥の声、朝市のにぎわい、海辺の波——明日の朝、世界のどこで目覚めるかはお楽しみです。</p>
     <span class="badge">すべての音は現地で録音した「実録音」です</span>
     <div class="devnote">
-      <p>Androidアプリは現在開発中です。まずWebテスト版で、音と目覚めの体験を試せます。</p>
-      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Webテスト版をひらく</a>
+      <p>Webテスト版では、音と目覚めの体験を今すぐ試せます。Android版は先行配布中です。</p>
+      <p class="status">Android版 v0.2.1 先行配布中／iPhone版は準備中／広告オフ買い切りは ¥500〜800 で予定</p>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">今すぐ試す（Webテスト版）</a>
+      <a class="btn" href="https://yuichiro-morimoto.github.io/world-alarm/#androidBtn" target="_blank" rel="noopener">Android版を試す</a>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 960 56" preserveAspectRatio="none" aria-hidden="true">
@@ -62,20 +64,26 @@
 <p class="place">ホーチミン</p>
 <p class="label">雨の街の音</p>
 <span class="real">実録音</span>
+<p class="desc">雨音と街の気配</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/vn-hochiminh-rain.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">ベトナム</p>
 <p class="place">ダナン</p>
-<p class="label">海辺の朝</p>
+<p class="label">波の強い海辺</p>
 <span class="real">実録音</span>
+<p class="desc">強めの波の音</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/vn-danang-nightbeach.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">インドネシア</p>
 <p class="place">バリ島</p>
-<p class="label">鳥と虫の合唱</p>
+<p class="label">にぎやかな鳥の声</p>
 <span class="real">実録音</span>
+<p class="desc">鳥と虫の声</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/id-bali-live-birds.mp3"></audio>
 </div>
 <div class="sound">
@@ -83,6 +91,8 @@
 <p class="place">ウブド</p>
 <p class="label">山道の鳥と虫</p>
 <span class="real">実録音</span>
+<p class="desc">静かな山道の鳥と虫</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/id-ubud-mountainpath.mp3"></audio>
 </div>
 <div class="sound">
@@ -90,13 +100,17 @@
 <p class="place">コタキナバル</p>
 <p class="label">カフェの朝</p>
 <span class="real">実録音</span>
+<p class="desc">朝のカフェの環境音</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/my-kotakinabalu-cafe.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">フィリピン</p>
 <p class="place">オスロブ</p>
-<p class="label">海辺の朝</p>
+<p class="label">静かな海辺の朝</p>
 <span class="real">実録音</span>
+<p class="desc">穏やかな波の音</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/ph-oslob-sea.mp3"></audio>
 </div>
 <div class="sound">
@@ -104,6 +118,8 @@
 <p class="place">プノンペン</p>
 <p class="label">朝の通りの音</p>
 <span class="real">実録音</span>
+<p class="desc">朝の通りの環境音</p>
+<p class="len">約30秒</p>
 <audio controls preload="none" src="sounds/kh-phnompenh-morning.mp3"></audio>
 </div>
 <div class="sound">
@@ -111,13 +127,17 @@
 
 <p class="label">秋の鳥の声</p>
 <span class="real">実録音</span>
+<p class="desc">秋の鳥の声</p>
+<p class="len">約85秒</p>
 <audio controls preload="none" src="sounds/jp-japan-1.mp3"></audio>
 </div>
 <div class="sound">
 <p class="country">日本</p>
 
-<p class="label">初夏の音</p>
+<p class="label">初夏の鳥の声</p>
 <span class="real">実録音</span>
+<p class="desc">初夏の鳥の声（2024年6月録音）</p>
+<p class="len">約81秒</p>
 <audio controls preload="none" src="sounds/jp-japan-2.mp3"></audio>
 </div>
     </div>
@@ -132,22 +152,31 @@
     </div>
   </section>
 
+
+  <section>
+    <h2>よくある質問</h2>
+    <div class="faq">
+<details><summary>なぜ「毎朝ちがう音」なの？</summary><p>同じ音を毎朝聞くと、脳がその音と「起きたくない気持ち」を結びつけて覚えてしまいます（条件反射）。音が毎回ちがえば結びつきができにくく、朝が少し軽くなります。</p></details>
+<details><summary>音はどこで録ったもの？</summary><p>すべて、旅人「もりー」が実際に現地へ行って録音した音です。フリー素材や作り物の音は使っていません。鳥の声、海辺の波、雨の街の音、朝のカフェの気配——その場所の朝、そのままの音で起こします。鐘や朝市の音は、今後の収録で追加していく予定です。</p></details>
+<details><summary>アプリは無料？</summary><p>はい、無料で使えます。アプリ内には広告が表示されますが、広告を消せる有料プラン（買い切り）も用意する予定です。広告が出るのは設定やコレクションの画面だけで、鳴っている最中の画面には出ません。アラーム自体はオフラインでも鳴ります。</p></details>
+<details><summary>音はこれからも増える？</summary><p>はい。ただし、音が増えるのは「もりー」が旅に出たときだけです。ジョグジャカルタ、ペナン、セブ、シェムリアップの音を追加予定で、旅のたびに増えていきます。アプリを入れておくだけで、あなたの「目覚められる場所」が増えていきます。</p></details>
+    </div>
+  </section>
+
+  <section>
+    <h2>もりーについて</h2>
+    <div class="support">
+      <p>作り手のもりーは、これまで12ヶ国とハワイ・グアムを旅してきました。旅先では現地の朝の音を録り続けています。</p>
+      <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn" href="https://www.tiktok.com/@molly_japanese" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </section>
   <section>
     <h2>新しい朝の音を、応援する</h2>
     <div class="support">
       <p>このアプリの音は、もりーの旅そのものです。旅を応援してもらえると、次の国へ行けるようになり、新しい朝の音が増えます。</p>
       <a class="btn" href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener">YouTubeで応援する（Super Thanks）</a>
       <p class="note">リンク先のYouTube「ホビサヤ」の動画で「ありがとう（Super Thanks）」から応援できます。</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>よくある質問</h2>
-    <div class="faq">
-<details><summary>なぜ「毎朝ちがう音」なの？</summary><p>同じ音を毎朝聞くと、脳がその音と「起きたくない気持ち」を結びつけて覚えてしまいます（条件反射）。音が毎回ちがえば、その結びつきができにくく、朝の憂鬱さが軽くなる、という考え方です。</p></details>
-<details><summary>音はどこで録ったもの？</summary><p>すべて、旅人「もりー」が実際に現地へ行って録音した音です。フリー素材や作り物の音は使っていません。寺の鐘、朝市のにぎわい、海辺の波——その場所の朝、そのままの音で起こします。</p></details>
-<details><summary>アプリは無料？</summary><p>はい、無料で使えます。アプリ内には広告が表示されますが、広告を消せる有料プラン（買い切り）も用意する予定です。広告が出るのは設定やコレクションの画面だけで、鳴っている最中の画面には出ません。アラーム自体はオフラインでも鳴ります。</p></details>
-<details><summary>音はこれからも増える？</summary><p>はい。ただし、音が増えるのは「もりー」が旅に出たときだけです。新しい旅のたびに、その土地の朝の音が追加されます。アプリを入れておくだけで、あなたの「目覚められる場所」が増えていきます。</p></details>
     </div>
   </section>
 </main>
